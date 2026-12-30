@@ -128,6 +128,9 @@ turntable/
 
 ## Build & Flash
 
+- Do not run `esp-env` or source `~/export-esp.sh`. The ESP32-C3 is RISC-V and builds with the stable toolchain; that script is only for Xtensa chips (ESP32, S2, S3).
+- `WIFI_SSID` and `WIFI_PASSWORD` must be set at compile time. For a build check without flashing, use dummy values: `WIFI_SSID=x WIFI_PASSWORD=x cargo build --release`.
+
 ```bash
 # Build
 cargo build --release
